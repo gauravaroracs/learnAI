@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (large/raw)
+learnNLP/fake.csv
+learnNLP/true.csv
+learnNLP/imdb.csv
+learnNLP/news_data.json
+
+# Notebook exports
+learnNLP/learning_nlp.html
+
+# Scratch/temporary notebooks
+**/scratch_*.ipynb
+**/*_copy.ipynb
